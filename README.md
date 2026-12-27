@@ -1,10 +1,7 @@
-# Multiloader - Stonecutter
-A gradle project template allows you to make a multi-loaders+versions mod using [Multi-loader Template](https://github.com/jaredlll08/MultiLoader-Template/) and [Stonecutter](https://stonecutter.kikugie.dev/).
+a bit of backstory of this project: i used to accidentally cmd + q cuz i play on macos so i was thinking of making a mod that would stop that.
 
-This template is based on [Faboslav](https://github.com/Faboslav) mods, extracted to be used as template.
+but then life happened, i got busy, and i never started working on this.
 
-# How-to Setup
-// TODO
+fast forward to 2 years later (now), so many mods with the same concept, and mojang themselves added this feature to the game.
 
----
-Note: This template has not carefully tested so there might be bugs, feel free to report or PR to make this template better!
+so i thought, fuck it, we ball, this is a troll mod now.
