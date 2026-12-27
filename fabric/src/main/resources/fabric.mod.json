@@ -13,9 +13,9 @@
   },
   "license": "${modLicense}",
   "icon": "${modId}.png",
-  "environment": "*",
+  "environment": "client",
   "entrypoints": {
-    "main": [
+    "client": [
       "labs.cosmic.evilquit.EvilQuit"
     ]
   },

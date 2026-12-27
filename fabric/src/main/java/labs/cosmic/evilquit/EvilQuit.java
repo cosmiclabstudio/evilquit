@@ -1,18 +1,12 @@
 package labs.cosmic.evilquit;
 
-import net.fabricmc.api.ModInitializer;
+import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 
-public class EvilQuit implements ModInitializer {
+public class EvilQuit implements ClientModInitializer {
 
     @Override
-    public void onInitialize() {
-
-        // This method is invoked by the Fabric mod loader when it is ready
-        // to load your mod. You can access Fabric and Common code in this
-        // project.
-
-        // Use Fabric to bootstrap the Common mod.
-        Constants.LOG.info("Hello Fabric world!");
-        CommonClass.init();
+    public void onInitializeClient() {
+        ClientTickEvents.END_CLIENT_TICK.register(CommonClass::onClientTick);
     }
 }

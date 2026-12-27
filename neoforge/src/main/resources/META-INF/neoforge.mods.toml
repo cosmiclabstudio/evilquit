@@ -9,8 +9,6 @@ version = "${modVersion}"
 displayName = "${modName}"
 authors = "${modAuthor}"
 description = "${modDescription}"
-logoFile = ""
-logoBlur = false
 displayURL = ""
 
 [[mixins]]
