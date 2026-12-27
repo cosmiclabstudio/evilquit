@@ -47,4 +47,4 @@ stonecutter {
     }
 }
 
-rootProject.name = "examplemod"
+rootProject.name = "evilquit"

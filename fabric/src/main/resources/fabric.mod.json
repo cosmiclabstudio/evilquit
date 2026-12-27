@@ -16,7 +16,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.example.examplemod.Examplemod"
+      "labs.cosmic.evilquit.EvilQuit"
     ]
   },
   "mixins": [
