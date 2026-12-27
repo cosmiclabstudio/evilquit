@@ -11,12 +11,6 @@ authors = "${modAuthor}"
 description = "${modDescription}"
 displayURL = ""
 
-[[mixins]]
-config = "${modId}.mixins.json"
-
-[[mixins]]
-config = "${modId}.neoforge.mixins.json"
-
 [[dependencies.${ modId }]]
 modId = "neoforge"
 type = "required"

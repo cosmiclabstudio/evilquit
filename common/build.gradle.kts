@@ -10,7 +10,6 @@ stonecutter {
 dependencies {
     minecraft("com.mojang:minecraft:${commonMod.mc}")
 
-    compileOnly("org.spongepowered:mixin:0.8.5")
     compileOnly("net.fabricmc:fabric-loader:${commonMod.dep("fabric_loader")}")
 }
 
