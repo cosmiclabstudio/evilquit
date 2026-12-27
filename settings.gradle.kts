@@ -39,7 +39,8 @@ stonecutter {
     create(rootProject) {
         versions(*uniqueVersions.toTypedArray())
 
-        dists.forEach { (branchName, branchVersions) ->
+        // gotta support forge if someone asks for it.
+        dists.filterValues { it.isNotEmpty() }.forEach { (branchName, branchVersions) ->
             branch(branchName) {
                 versions(*branchVersions.toTypedArray())
             }
