@@ -9,6 +9,7 @@ version = "${modVersion}"
 displayName = "${modName}"
 authors = "${modAuthor}"
 description = "${modDescription}"
+iconFile = "${modId}.png"
 displayURL = ""
 
 [[dependencies.${ modId }]]
