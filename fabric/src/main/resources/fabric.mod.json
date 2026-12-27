@@ -24,8 +24,5 @@
     "fabric-api": "*",
     "minecraft": ">=${minMinecraftVersion} <=${maxMinecraftVersion}",
     "java": ">=${javaVersion}"
-  },
-  "suggests": {
-    "another-mod": "*"
   }
 }
