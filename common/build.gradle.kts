@@ -1,38 +1,17 @@
 plugins {
     id("multiloader-common")
-    id("fabric-loom") version "1.11-SNAPSHOT"
-    kotlin("jvm") version "2.2.0"
-    id("com.google.devtools.ksp") version "2.2.0-2.0.2"
-    id("dev.kikugie.fletching-table.fabric") version "0.1.0-alpha.14"
+    id("net.fabricmc.fabric-loom") version "1.19.7"
 }
 
 stonecutter {
 
 }
 
-fletchingTable {
-    j52j.register("main") {
-        extension("json", "**/*.json5")
-    }
-}
-
-loom {
-    mixin {
-        useLegacyMixinAp = false
-    }
-}
-
 dependencies {
-    minecraft(group = "com.mojang", name = "minecraft", version = commonMod.mc)
-    mappings(loom.layered {
-        officialMojangMappings()
-        commonMod.depOrNull("parchment")?.let { parchmentVersion ->
-            parchment("org.parchmentmc.data:parchment-${commonMod.mc}:$parchmentVersion@zip")
-        }
-    })
+    minecraft("com.mojang:minecraft:${commonMod.mc}")
 
     compileOnly("org.spongepowered:mixin:0.8.5")
-    modCompileOnly("net.fabricmc:fabric-loader:${commonMod.dep("fabric_loader")}")
+    compileOnly("net.fabricmc:fabric-loader:${commonMod.dep("fabric_loader")}")
 }
 
 val commonJava: Configuration by configurations.creating {

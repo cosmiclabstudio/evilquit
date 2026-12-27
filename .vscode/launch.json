@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "NeoForge Client (:neoforge:26.3)",
+      "presentation": {
+        "group": "Mod Development - 26.3",
+        "order": 0
+      },
+      "projectName": "neoforge-26.3",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/marchie/Projects/evilquit/neoforge/versions/26.3/build/moddev/clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/marchie/Projects/evilquit/neoforge/versions/26.3/build/moddev/clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003devilquit%%/Users/marchie/Projects/evilquit/neoforge/versions/26.3/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/neoforge/versions/26.3/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "NeoForge Server (:neoforge:26.3)",
+      "presentation": {
+        "group": "Mod Development - 26.3",
+        "order": 1
+      },
+      "projectName": "neoforge-26.3",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/marchie/Projects/evilquit/neoforge/versions/26.3/build/moddev/serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/marchie/Projects/evilquit/neoforge/versions/26.3/build/moddev/serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003devilquit%%/Users/marchie/Projects/evilquit/neoforge/versions/26.3/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/neoforge/versions/26.3/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "NeoForge Client (:neoforge:26.4)",
+      "presentation": {
+        "group": "Mod Development - 26.4",
+        "order": 0
+      },
+      "projectName": "neoforge-26.4",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/marchie/Projects/evilquit/neoforge/versions/26.4/build/moddev/clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/marchie/Projects/evilquit/neoforge/versions/26.4/build/moddev/clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003devilquit%%/Users/marchie/Projects/evilquit/neoforge/versions/26.4/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/neoforge/versions/26.4/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "NeoForge Server (:neoforge:26.4)",
+      "presentation": {
+        "group": "Mod Development - 26.4",
+        "order": 1
+      },
+      "projectName": "neoforge-26.4",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/marchie/Projects/evilquit/neoforge/versions/26.4/build/moddev/serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/marchie/Projects/evilquit/neoforge/versions/26.4/build/moddev/serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003devilquit%%/Users/marchie/Projects/evilquit/neoforge/versions/26.4/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/neoforge/versions/26.4/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}

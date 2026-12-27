@@ -1,14 +1,13 @@
 plugins {
     `multiloader-loader`
-    id("net.neoforged.moddev") version "2.0.107"
-    kotlin("jvm") version "2.2.0"
-    id("com.google.devtools.ksp") version "2.2.0-2.0.2"
-    id("dev.kikugie.fletching-table.neoforge") version "0.1.0-alpha.13"
+    id("net.neoforged.moddev") version "2.0.149"
 }
 
 neoForge {
     enable {
         version = commonMod.dep("neoforge")
+        // skip decompiling, saves a lot of setup time
+        isDisableRecompilation = true
     }
 }
 
